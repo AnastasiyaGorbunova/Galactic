@@ -1,0 +1,62 @@
+.footer {
+    display: block;
+    background-color: #000000;
+    color: rgba(255, 255, 255, 0.8);
+
+    background: radial-gradient(1.08% 50% at 48.67% 50%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.2) 100%), linear-gradient(180deg, #000000 0%, #2E2E2E 100%);
+    padding: 30px 0;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+
+.site-map {
+    display: flex;
+    line-height: 21px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: space-between;
+    justify-content: space-between;
+    align-items: stretch;
+    height: 150px;
+    margin: 30px 0 35px;
+}
+
+.site-map-item {
+    display: block;
+
+
+}
+
+.site-map-item a {
+
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.site-map-item_title a {
+    display: block;
+    font-weight: 700;
+
+    color: rgba(255, 255, 255);
+}
+
+.site-map-item_link {
+    display: block;
+}
+
+
+
+.site-map-item_link:hover {
+    border-bottom: 1px solid #FFFFFF;
+}
+
+.networks {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.link-network {
+    display: block;
+
+}

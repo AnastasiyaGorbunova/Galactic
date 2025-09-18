@@ -1,0 +1,200 @@
+/* Общие */
+.wrap-spring-collection-page {
+    display: flex;
+    overflow: hidden;
+}
+
+.collection-gallery {
+    display: block;
+    position: relative;
+    background-color: #fff;
+    width: 100%;
+
+    cursor: pointer;
+    color: #fff;
+}
+
+.bootstap-gallery {
+    display: block;
+    text-align: center;
+}
+
+.carousel-item img {
+    max-height: calc(100vh - 100px);
+    width: auto;
+}
+
+.carousel-item {
+    text-align: center;
+}
+
+.navigation-control {
+    position: absolute;
+    display: block;
+    background-color: #000;
+    top: 60%;
+    bottom: 0;
+    height: 133px;
+    border-radius: 73px;
+    margin: auto;
+    padding: 24px;
+    transition: 0.3s all ease-in-out;
+
+}
+
+.navigation-control .title {
+    font-weight: 600;
+    font-size: 33px;
+    line-height: 47px;
+}
+
+.navigation-control .gender {
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 43px;
+}
+
+.navigation-control .button {
+    display: none;
+}
+
+.navigation-control .button .title {
+    font-weight: 600;
+    font-size: 37px;
+    line-height: 53px;
+}
+
+
+.navigation-control .icon,
+.navigation-control .icon img {
+    display: block;
+    width: 60px;
+    height: 60px;
+}
+
+/* левый */
+.collection-gallery:first-child {
+    text-align: left;
+}
+
+.collection-gallery:first-child .icon {
+    margin-right: 23px;
+}
+
+.collection-gallery:first-child .navigation-control {
+    right: 0;
+    border-radius: 73px 0 0 73px;
+    padding: 24px 142px 24px 61px;
+}
+
+.collection-gallery:first-child .navigation-control .button .icon {
+    transform: rotate(180deg);
+}
+
+/* правый */
+.collection-gallery:last-child {
+    text-align: right;
+}
+
+
+.collection-gallery:last-child .icon {
+    margin-left: 23px;
+}
+
+.collection-gallery:last-child .navigation-control {
+    left: 0;
+
+    transform: translate(0%, 0);
+    border-radius: 0 73px 73px 0;
+    padding: 24px 61px 24px 142px;
+}
+
+
+/* Для hover */
+
+
+.collection-gallery:hover .navigation-control {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
+.collection-gallery:hover .navigation-control .button {
+    display: flex;
+}
+
+.collection-gallery:hover .navigation-control .button .title {
+    display: block;
+}
+
+.collection-gallery:hover .navigation-control .wrap-decription .title,
+.collection-gallery:hover .navigation-control .wrap-decription .gender {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+/* левый */
+.collection-gallery:first-child:hover {
+    text-align: right;
+}
+
+.collection-gallery:first-child:hover .navigation-control {
+    left: 0;
+    right: auto;
+    border-radius: 0 73px 73px 0;
+    padding: 24px 61px 24px 30px;
+    flex-direction: row;
+}
+
+.collection-gallery:first-child:hover .navigation-control .button {
+    flex-direction: row;
+}
+
+.collection-gallery:first-child:hover .navigation-control .button .title {
+    display: block;
+}
+
+.collection-gallery:first-child:hover .navigation-control .wrap-decription {
+    margin-left: 100px;
+
+}
+
+.collection-gallery:first-child:hover .navigation-control .wrap-decription .title,
+.collection-gallery:first-child:hover .navigation-control .wrap-decription .gender {
+    text-align: right;
+}
+
+
+/* правый */
+.collection-gallery:last-child:hover {
+    text-align: left;
+}
+
+.collection-gallery:last-child:hover .navigation-control {
+
+    left: 100%;
+    transform: translate(-100%, 0);
+    border-radius: 73px 0 0 73px;
+    padding: 24px 30px 24px 61px;
+    flex-direction: row-reverse;
+}
+
+.collection-gallery:last-child:hover .navigation-control .button {
+    flex-direction: row-reverse;
+}
+
+.collection-gallery:last-child:hover .navigation-control .button .title {
+    display: block;
+}
+
+.collection-gallery:last-child:hover .navigation-control .wrap-decription {
+    margin-right: 100px;
+
+}
+
+.collection-gallery:last-child:hover .navigation-control .wrap-decription .title,
+.collection-gallery:last-child:hover .navigation-control .wrap-decription .gender {
+    text-align: left;
+}

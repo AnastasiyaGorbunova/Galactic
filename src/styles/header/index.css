@@ -1,0 +1,150 @@
+.header {
+    display: block;
+    padding-top: 32px;
+    padding-bottom: 8px;
+    top: 0;
+    position: sticky;
+    background-color: #000;
+    background-image: url("../../images/background/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-attachment: fixed;
+    z-index: 11;
+}
+
+.wrap-flex {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-content: center;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Kaisei Tokumin';
+    font-style: normal;
+    font-weight: 800;
+    font-size: 43px;
+    line-height: 62px;
+    letter-spacing: 0.3em;
+}
+
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu.active .menu-item {
+    color: #a6a6a6;
+}
+
+
+.menu.active .menu-item.active {
+    color: #fff;
+}
+
+.wrap-fly-menu {
+    display: block;
+    position: relative;
+}
+
+.wrap-fly-menu:hover .submenu-item {
+    display: block;
+}
+
+.submenu-item {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background: #333232;
+    padding: 10px 20px 20px;
+}
+
+.submenu-item_link {
+    display: block;
+    margin: 10px 0px;
+}
+
+.submenu-item_link:hover {
+    border-bottom: 1px solid #fff;
+}
+
+.menu .menu-item {
+    font-family: 'Kurale';
+    display: inline-flex;
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 34px;
+    height: 53px;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.menu .menu-item:hover {
+    border-bottom: 1px solid #fff;
+}
+
+.user-block {
+    display: flex;
+    align-items: center;
+    gap: 11.35px;
+}
+
+
+/* Анимация иконок */
+/* исходник */
+a.icon-search {
+    display: block;
+    height: 35px;
+    width: 35px;
+    background-image: url("../../images/icons/search.svg");
+    background-repeat: no-repeat;
+}
+
+a.icon-bag {
+    display: block;
+    height: 35px;
+    width: 35px;
+    background-image: url("../../images/icons/bag.svg");
+    background-repeat: no-repeat;
+}
+
+a.icon-favorites {
+    display: block;
+    height: 35px;
+    width: 35px;
+    background-image: url("../../images/icons/favorites.svg");
+    background-repeat: no-repeat;
+}
+
+a.icon-user {
+    display: block;
+    height: 35px;
+    width: 35px;
+    background-image: url("../../images/icons/user.svg");
+    background-repeat: no-repeat;
+}
+
+
+/* Касание иконок */
+a.icon-search:hover {
+    background-image: url("../../images/icons/search-hover.svg");
+}
+
+a.icon-bag:hover {
+    background-image: url("../../images/icons/bag-hover.svg");
+}
+
+a.icon-favorites:hover {
+    background-image: url("../../images/icons/favorites-hover.svg");
+}
+
+a.icon-user:hover {
+    background-image: url("../../images/icons/user-hover.svg");
+}

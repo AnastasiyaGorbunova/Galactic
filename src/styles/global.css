@@ -1,0 +1,32 @@
+body {
+    background-color: #000;
+    background-image: url("../images/background/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-attachment: fixed;
+    color: #fff;
+    /* sans-serif - без засечек */
+    font-family: 'Anek Malayalam', sans-serif;
+    font-style: normal;
+
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    position: relative;
+
+}
+
+a,
+a:link,
+a:visited,
+a:focus,
+a:hover,
+a:active {
+    color: #fff
+}
+
+.container {
+    max-width: 1360px;
+    margin: 0 auto;
+}
